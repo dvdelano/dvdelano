@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="David Vitoria - Solutions Architect, Integration Architect, Agentic AI Engineer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="nodeGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.06"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="14" fill="url(#bgGrad)"/>
+  <rect width="1200" height="300" rx="14" fill="url(#grid)"/>
+
+  <!-- Ambient glow orbs -->
+  <circle cx="200" cy="150" r="145" fill="url(#nodeGlow)"/>
+  <circle cx="1060" cy="70" r="120" fill="url(#nodeGlow)"/>
+
+  <!-- Left Architectural Constellation (Cloud + Integration + Agentic AI) -->
+  <g stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5" fill="none">
+    <line x1="95" y1="85" x2="195" y2="65"/>
+    <line x1="95" y1="85" x2="150" y2="155"/>
+    <line x1="195" y1="65" x2="275" y2="115"/>
+    <line x1="150" y1="155" x2="275" y2="115"/>
+    <line x1="150" y1="155" x2="115" y2="230"/>
+    <line x1="150" y1="155" x2="245" y2="215"/>
+    <line x1="275" y1="115" x2="245" y2="215"/>
+    <line x1="275" y1="115" x2="345" y2="155"/>
+    <line x1="245" y1="215" x2="345" y2="155"/>
+    <path d="M 65 185 Q 130 130 195 65" stroke="#818CF8" stroke-opacity="0.35" stroke-dasharray="4 4"/>
+    <path d="M 115 230 Q 230 245 345 155" stroke="#34D399" stroke-opacity="0.35" stroke-dasharray="4 4"/>
+  </g>
+
+  <!-- Constellation Nodes -->
+  <g>
+    <circle cx="95" cy="85" r="6" fill="#38BDF8"/>
+    <circle cx="195" cy="65" r="7" fill="#818CF8"/>
+    <circle cx="150" cy="155" r="10" fill="#0F172A" stroke="#38BDF8" stroke-width="3"/>
+    <circle cx="150" cy="155" r="4" fill="#38BDF8"/>
+    <circle cx="275" cy="115" r="9" fill="#0F172A" stroke="#818CF8" stroke-width="2.5"/>
+    <circle cx="275" cy="115" r="3.5" fill="#818CF8"/>
+    <circle cx="115" cy="230" r="5.5" fill="#34D399"/>
+    <circle cx="245" cy="215" r="7" fill="#38BDF8"/>
+    <circle cx="345" cy="155" r="8" fill="#0F172A" stroke="#34D399" stroke-width="2.5"/>
+    <circle cx="345" cy="155" r="3.5" fill="#34D399"/>
+  </g>
+
+  <!-- Vertical Accent Divider -->
+  <line x1="415" y1="58" x2="415" y2="242" stroke="url(#accentGrad)" stroke-width="2.5" stroke-opacity="0.75"/>
+
+  <!-- Typography -->
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+    <text x="455" y="122" fill="#F8FAFC" font-size="52" font-weight="700" letter-spacing="0.5">David Vitoria</text>
+    <text x="455" y="168" fill="#38BDF8" font-size="22" font-weight="600" letter-spacing="0.3">Solutions Architect · Integration Architect · Agentic AI Engineer</text>
+    <text x="455" y="206" fill="#94A3B8" font-size="17" font-weight="400" letter-spacing="0.4">Multicloud (AWS · GCP · Azure)  |  Enterprise &amp; SAP Integration  |  25+ Years Experience</text>
+    <rect x="455" y="228" width="210" height="3.5" rx="2" fill="url(#accentGrad)"/>
+  </g>
+</svg>
